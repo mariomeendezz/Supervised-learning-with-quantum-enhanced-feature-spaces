@@ -7,3 +7,4 @@ qiskit-ibm-runtime==0.47.0
 scikit-learn==1.8.0
 scipy==1.17.1
 tqdm==4.67.3
+pylatexenc==2.11
